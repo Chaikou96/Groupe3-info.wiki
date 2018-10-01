@@ -5,7 +5,7 @@ Sébastien Rouff
 Mohammad Bin Mohd Shukri
 Glenn Jeannin
 
-## ### ## # Compte rendu des séances.
+## Compte rendu des séances.
 
 
 L’objet des séances était de réaliser l’exercice chalenge sur l’algorithmique, l’algo de tassage.
