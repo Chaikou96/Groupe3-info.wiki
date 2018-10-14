@@ -9,9 +9,9 @@ Chaikou Ahmadou Tidiane Diallo
 ## Compte rendu des séances - Algo.
 
 
-L’objet des séances était de réaliser l’exercice chalenge sur l’algorithmique, l’algo de tassage.
-Tout d’abord, après concertation nous avons remarqué qu’il existait énormément de démarche différent afin aboutir à l’objectif, un algorithme de tassage pour un 	tableau donné en C. 
-Après confrontation en TD et commentaire, voici ce qu’il en résulte, le principe de l’algo final proposé était de décalé les valeurs du tableau quand la valeur -1 est rencontrée, jusqu’à ce que le passage soit fini. Il semblerait que cette technique consomme énormément de ressources et avait donc une grande complexité.
+L’objet des séances était de réaliser l’exercice chalenge sur l’algorithmique, trier une liste chaînée.
+Nous avons voulu appliqué le meilleur algorithme de tri vu en cours qui est le quicksort, or le quicksort nécessitant de devoir soit avancer ou reculer dans une liste, nous nous sommes rendu comptes qu'il n'était pas directement utilisable sur les listes chaînées vu que on ne peut faire des opérations que à partir de la tête de liste, notre difficulté majeure reside dans le fait d'adapter le quicksort à une liste chaînée en enlevant l'option de pouvoir reculer.
+Sinon, nous opterons pour un tri bulle sur la liste châinée.
 
 
 ## Compte rendu des séances - Raisonnement structure algébrique.
