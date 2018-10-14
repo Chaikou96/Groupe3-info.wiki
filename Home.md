@@ -11,7 +11,7 @@ Chaikou Ahmadou Tidiane Diallo
 
 L’objet des séances était de réaliser l’exercice chalenge sur l’algorithmique, trier une liste chaînée.
 Nous avons voulu appliqué le meilleur algorithme de tri vu en cours qui est le quicksort, or le quicksort nécessitant de devoir soit avancer ou reculer dans une liste, nous nous sommes rendu comptes qu'il n'était pas directement utilisable sur les listes chaînées vu que on ne peut faire des opérations que à partir de la tête de liste, notre difficulté majeure reside dans le fait d'adapter le quicksort à une liste chaînée en enlevant l'option de pouvoir reculer.
-Sinon, nous opterons pour un tri bulle sur la liste châinée.
+Sinon, nous opterons pour un tri bulle sur la liste chaînée.
 
 
 ## Compte rendu des séances - Raisonnement structure algébrique.
